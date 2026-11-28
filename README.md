@@ -34,8 +34,6 @@ Claude Code를 쓰는 프로젝트마다 층이 생기고, 그 안에서 Claude�
 ## 주요 기능 · Features
 - **프로젝트별 층:** 최근 7일 안에 쓴 프로젝트가 층으로 나타나고, 쓰지 않는 층은 목록에서 지울 수 있습니다.
   *Floors per project: projects used in the last 7 days appear as floors, and you can remove the ones you no longer use.*
-- **Cowork 층:** Claude Code용 앱이지만, 컴퓨터에서 실행한 예전 Cowork 작업이 최근 7일 안에 있으면 1층에 보입니다. 클라우드에서 실행되는 Cowork 작업과 채팅은 보이지 않습니다.
-  *Cowork floor: Cloffice is built for Claude Code, but recent Cowork tasks that ran on your computer appear on the first floor. Cowork tasks running in the cloud and chats do not appear.*
 - **세션과 서브에이전트:** 세션마다 Claude 한 명이 일하고, 서브에이전트도 직원으로 나타납니다.
   *Sessions and subagents: each session is one Claude at work, and subagents show up as staff too.*
 - **도구별 방:** 파일 읽기는 자료실, 코드 수정은 개발실, 명령 실행은 서버실, 웹 검색은 정보검색실에서 합니다.
@@ -70,8 +68,8 @@ Cloffice는 Claude Code를 처음 설치했을 때의 기본 폴더 **`~/.claude
 *When a new version is out, an update button appears at the top right. Click it, and Cloffice downloads the new version, checks its signature and notarization, then reopens.*
 
 ## 읽는 데이터와 네트워크 · Data and network
-- Claude Code 세션 기록(`~/.claude/projects`)과 Claude 데스크탑 앱의 Cowork 세션 기록을 읽기만 합니다. 고치지 않습니다.
-  *Cloffice only reads Claude Code session logs (`~/.claude/projects`) and the Cowork session logs of the Claude desktop app. It never changes them.*
+- Claude Code 세션 기록(`~/.claude/projects`)을 읽기만 합니다. 고치지 않습니다.
+  *Cloffice only reads Claude Code session logs (`~/.claude/projects`). It never changes them.*
 - 네트워크는 업데이트를 확인하고 받을 때만 씁니다. 이때 GitHub에 다운로드 요청만 보내고, Claude Code 기록은 어디로도 보내지 않습니다.
   *It uses the network only to check for and download updates. It sends GitHub nothing but the download request, and your Claude Code logs never leave your Mac.*
 
