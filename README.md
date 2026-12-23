@@ -38,6 +38,10 @@ Claude Code를 쓰는 프로젝트마다 층이 생기고, 그 안에서 Claude�
   *Sessions and subagents: each session is one Claude at work, and subagents show up as staff too.*
 - **도구별 방:** 파일 읽기는 자료실, 코드 수정은 개발실, 명령 실행은 서버실, 웹 검색은 정보검색실에서 합니다.
   *A room per tool: reading files happens in the library, editing code in the dev room, commands in the server room, web search in the research room.*
+- **질문 알림:** Claude가 답을 기다리면 사무실에 빨간 (?)가 뜨고 macOS 알림이 옵니다.
+  *Question alerts: when Claude waits for your answer, a red (?) appears in the office and a macOS notification arrives.*
+- **다른 AI 작업자:** Claude가 Orca 같은 도구로 다른 AI에게 맡긴 일도 직원으로 보이고, 작업 공간을 나눠도 한 층에 모입니다.
+  *Other AI workers: work Claude hands to another AI through tools like Orca shows up as staff, and split workspaces gather on one floor.*
 - **활동 로그:** 누가 무엇을 했는지 시간순으로 보여 줍니다.
   *Activity log: who did what, in order.*
 - **자동 업데이트:** 새 버전이 나오면 버튼 하나로 업데이트합니다.
